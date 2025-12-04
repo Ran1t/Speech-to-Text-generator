@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    height:4rem;
+    background: linear-gradient(135deg,rgba(100, 20, 100, 0.812),rgb(82, 10, 227));
+    display: flex;
+    justify-content: center;
+}
+.nav-text-cont{
+    display:flex;
+    align-items: center;
+}
+.nav-text{
+    font-size: 2rem;
+    font-weight:900;
+    color:white;
+    font-family: sans-serif;
+}
+.body{
+    height:100vh;
+    background:linear-gradient(120deg,wheat,lightyellow)
+}
+.text-area-cont{
+    height:55vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.text{
+    margin:2rem;
+    height:80%;
+    width:90%;
+    resize:none;
+    font-size: 1.1rem;
+    border-radius:10px;
+    border:2px solid #555;
+    outline:none;
+}
+.text:hover{
+    transform: translateY(-2px);
+    box-shadow:2px 2px 2px rgba(100, 20, 100, 0.812);
+}
+.text:focus{
+    transform: translateY(0px);
+    box-shadow:0 0 0 rgba(0, 0, 0, 0);
+}
+.btn-cont{
+    height:5rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    padding:1.2rem;
+    border-radius:50%;
+    cursor:pointer;
+}
+.record-text{
+    margin:10px;
+    font-size: 18px;
+    font-weight:600;
+}
+.record{
+    background-color: lightgreen;
+}
+.record:hover{
+    background-color:rgb(144, 238, 144,0.7) ;
+}
+.record:active{
+    background-color:rgb(144, 238, 144,0.5);
+}
+.stop{
+    background-color: red;
+}
+.stop:hover{
+    background-color:rgb(255,0,0,0.7);
+}
+.stop:active{
+    background-color:rgb(255,0,0,0.5);
+}
