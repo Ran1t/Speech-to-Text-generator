@@ -82,3 +82,54 @@
 .stop:active{
     background-color:rgb(255,0,0,0.5);
 }
+
+.save-cont{
+    display:flex; justify-content:center; margin-top:10px;
+}
+.save{
+    padding:0.8rem 1.2rem;
+    border-radius:6px;
+    background:blue;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.notes-cont{
+    margin:20px; text-align:center;
+}
+.notes-list{
+    list-style:none; margin-top:10px; font-size:1rem;
+}
+.notes-list li{
+    padding:6px;
+    background:white;
+    margin:5px auto;
+    width:90%;
+    border-radius:6px;
+}
+.note-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 6px;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 4px;
+}
+
+.delete-btn i {
+    color: red;
+}
+
+.delete-btn:hover i {
+    opacity: 0.6;
+}
